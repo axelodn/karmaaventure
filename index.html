@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karma Aventure — Descentes de canyoning encadrées par des guides diplômés d'État. Vivez l'aventure en toute sécurité dans les plus beaux canyons." />
+  <title>Karma Aventure — Canyoning & Sensations Fortes | Guides Diplômés d'État</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Karma Aventure — Accueil">
+        <span class="brand-mark">KA</span>
+        <span class="brand-text">Karma<span>Aventure</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#parcours">Parcours</a>
+        <a href="#pourquoi">Pourquoi nous</a>
+        <a href="#pour-qui">Pour qui ?</a>
+        <a href="#faq">Infos pratiques</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#parcours" class="btn btn-cta btn-sm">Réserver</a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-media" aria-hidden="true">
+      <!-- Espace vidéo/photo de fond spectaculaire -->
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">Canyoning · Guides diplômés d'État</span>
+      <h1 class="hero-title">
+        Plongez au cœur<br />
+        de <span class="accent">l'aventure pure</span>.
+      </h1>
+      <p class="hero-sub">
+        Sauts, toboggans naturels, rappels dans des cascades cristallines. Vivez une descente
+        inoubliable encadrée par des professionnels passionnés — en toute sécurité.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#parcours" class="btn btn-cta">Réserver mon aventure →</a>
+        <a href="#parcours" class="btn btn-ghost">Découvrir les parcours</a>
+      </div>
+
+      <ul class="hero-pills" aria-label="Points de réassurance">
+        <li>✓ 100% sécurisé</li>
+        <li>✓ Matériel fourni</li>
+        <li>✓ Dès 7 ans</li>
+        <li>✓ Petits groupes</li>
+      </ul>
+    </div>
+
+    <a href="#pourquoi" class="scroll-cue" aria-label="Défiler vers le bas">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ====== POURQUOI NOUS CHOISIR ====== -->
+  <section class="section" id="pourquoi">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow dark">Pourquoi Karma Aventure ?</span>
+        <h2>Une expérience <span class="accent">pensée pour vous</span>.</h2>
+        <p class="section-lede">
+          Notre mission : vous offrir les plus belles descentes de canyoning dans un cadre
+          100% maîtrisé. La passion du métier, la rigueur de la sécurité.
+        </p>
+      </div>
+
+      <div class="grid-features">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Guides diplômés d'État</h3>
+          <p>Tous nos moniteurs sont BE/DE Canyon, formés aux premiers secours et aux
+          techniques de cordes les plus exigeantes.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-3V4a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M12 12v6"/><path d="M9 15h6"/></svg>
+          </div>
+          <h3>Matériel haut de gamme</h3>
+          <p>Combinaisons néoprène 5mm, casques, baudriers et cordes vérifiés avant chaque
+          sortie. Tout est fourni, rien à prévoir.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="17" cy="7" r="3"/><path d="M21 21v-1a3 3 0 0 0-2-2.83"/></svg>
+          </div>
+          <h3>Petits groupes</h3>
+          <p>8 personnes maximum par guide. Une expérience intimiste, personnalisée, et un
+          rythme qui s'adapte à votre niveau.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7l-9-5z"/></svg>
+          </div>
+          <h3>Sécurité absolue</h3>
+          <p>Repérages quotidiens, analyse météo, débit des rivières surveillé. Nous
+          n'engageons un groupe que quand toutes les conditions sont réunies.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NOS PARCOURS ====== -->
+  <section class="section section-alt" id="parcours">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow dark">Nos parcours</span>
+        <h2>Choisissez votre <span class="accent">terrain de jeu</span>.</h2>
+        <p class="section-lede">
+          De la balade familiale dans une eau turquoise à la descente engagée pour adrénaline-addicts,
+          trouvez le canyon qui vous correspond.
+        </p>
+      </div>
+
+      <div class="grid-cards">
+
+        <!-- Carte 1 -->
+        <article class="course-card">
+          <div class="course-media">
+            <div class="course-img course-img-1" role="img" aria-label="Canyon des Écrins"></div>
+            <span class="badge badge-green">Découverte</span>
+          </div>
+          <div class="course-body">
+            <h3>Canyon des Oules</h3>
+            <p class="course-desc">Un canyon joueur, baignades turquoise et petits sauts facultatifs. Parfait pour une première fois.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>3h</span></li>
+              <li><strong>Âge mini</strong><span>7 ans</span></li>
+              <li><strong>Niveau</strong><span>Facile</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">55€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 2 -->
+        <article class="course-card popular">
+          <div class="course-media">
+            <div class="course-img course-img-2" role="img" aria-label="Canyon du Fournel"></div>
+            <span class="badge badge-orange">Sportif</span>
+            <span class="tag-popular">★ Le + réservé</span>
+          </div>
+          <div class="course-body">
+            <h3>Canyon du Fournel</h3>
+            <p class="course-desc">Sauts de 6 à 8m, rappels dans la cascade, toboggans lisses. Le combo parfait sensations / beauté.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>4h30</span></li>
+              <li><strong>Âge mini</strong><span>12 ans</span></li>
+              <li><strong>Niveau</strong><span>Sportif</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">75€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 3 -->
+        <article class="course-card">
+          <div class="course-media">
+            <div class="course-img course-img-3" role="img" aria-label="Canyon de la Pisse"></div>
+            <span class="badge badge-red">Extrême</span>
+          </div>
+          <div class="course-body">
+            <h3>Canyon de la Pisse</h3>
+            <p class="course-desc">Rappels de 40m, sauts engagés, parcours technique. Réservé aux initiés en quête d'adrénaline pure.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>6h</span></li>
+              <li><strong>Âge mini</strong><span>16 ans</span></li>
+              <li><strong>Niveau</strong><span>Extrême</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">95€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 4 -->
+        <article class="course-card">
+          <div class="course-media">
+            <div class="course-img course-img-4" role="img" aria-label="Canyon de Tramouillon"></div>
+            <span class="badge badge-green">Découverte</span>
+          </div>
+          <div class="course-body">
+            <h3>Tramouillon Famille</h3>
+            <p class="course-desc">Le canyon idéal avec les enfants : eau claire, petits toboggans, ambiance ludique et bienveillante.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>2h30</span></li>
+              <li><strong>Âge mini</strong><span>7 ans</span></li>
+              <li><strong>Niveau</strong><span>Facile</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">49€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 5 -->
+        <article class="course-card">
+          <div class="course-media">
+            <div class="course-img course-img-5" role="img" aria-label="Canyon du Rabioux"></div>
+            <span class="badge badge-orange">Sportif</span>
+          </div>
+          <div class="course-body">
+            <h3>Canyon du Rabioux</h3>
+            <p class="course-desc">Un enchaînement spectaculaire de sauts et de rappels dans un décor minéral grandiose.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>5h</span></li>
+              <li><strong>Âge mini</strong><span>14 ans</span></li>
+              <li><strong>Niveau</strong><span>Sportif</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">85€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 6 -->
+        <article class="course-card">
+          <div class="course-media">
+            <div class="course-img course-img-6" role="img" aria-label="Journée intégrale"></div>
+            <span class="badge badge-red">Extrême</span>
+          </div>
+          <div class="course-body">
+            <h3>Journée Intégrale</h3>
+            <p class="course-desc">Deux canyons enchaînés, pique-nique en pleine nature, le parcours d'une vie pour les passionnés.</p>
+            <ul class="course-meta">
+              <li><strong>Durée</strong><span>Journée</span></li>
+              <li><strong>Âge mini</strong><span>16 ans</span></li>
+              <li><strong>Niveau</strong><span>Expert</span></li>
+            </ul>
+            <div class="course-footer">
+              <span class="price">140€<small>/pers.</small></span>
+              <a href="#contact" class="btn btn-cta btn-sm">Voir les détails</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== POUR QUI ? ====== -->
+  <section class="section" id="pour-qui">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow dark">Pour qui ?</span>
+        <h2>Une aventure pour <span class="accent">chaque tribu</span>.</h2>
+      </div>
+
+      <div class="grid-audience">
+
+        <article class="audience-card audience-family">
+          <div class="audience-inner">
+            <span class="audience-tag">Familles</span>
+            <h3>Les premiers souvenirs<br/>d'une vie.</h3>
+            <p>Des parcours ludiques et sécurisés dès 7 ans. Nos guides adorent faire rire les enfants
+            tout en veillant à chaque pas. Les parents profitent, les enfants adorent.</p>
+            <a href="#contact" class="btn btn-cta btn-sm">Offrir l'aventure à ma famille</a>
+          </div>
+        </article>
+
+        <article class="audience-card audience-evg">
+          <div class="audience-inner">
+            <span class="audience-tag">EVG / EVJF</span>
+            <h3>L'avant-mariage<br/>qu'ils n'oublieront jamais.</h3>
+            <p>Des formules groupe avec options surprises : t-shirts personnalisés, photos et vidéos
+            HD du parcours, apéritif au bord de la rivière. On s'occupe de tout.</p>
+            <a href="#contact" class="btn btn-cta btn-sm">Organiser mon EVG/EVJF</a>
+          </div>
+        </article>
+
+        <article class="audience-card audience-pro">
+          <div class="audience-inner">
+            <span class="audience-tag">Séminaires & Entreprises</span>
+            <h3>Le team building<br/>qui crée du lien.</h3>
+            <p>Cohésion, dépassement de soi, déconnexion. Devis sur-mesure, logistique complète,
+            facturation pro. Idéal jusqu'à 40 personnes.</p>
+            <a href="#contact" class="btn btn-cta btn-sm">Demander un devis pro</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== INFOS PRATIQUES / FAQ ====== -->
+  <section class="section section-alt" id="faq">
+    <div class="container grid-faq">
+
+      <div class="faq-intro">
+        <span class="eyebrow dark">Infos pratiques</span>
+        <h2>Tout ce qu'il faut savoir <span class="accent">avant de sauter</span>.</h2>
+        <p>Pas de stress : on vous briefe en détail avant chaque descente. Voici les questions
+        les plus fréquentes pour préparer votre journée sereinement.</p>
+
+        <div class="info-blocks">
+          <div class="info-block">
+            <h4>À apporter</h4>
+            <p>Maillot de bain, baskets fermées (qui peuvent être mouillées), serviette et une
+            collation. Le reste, c'est nous.</p>
+          </div>
+          <div class="info-block">
+            <h4>Point de rendez-vous</h4>
+            <p>Base Karma Aventure — parking indiqué par GPS à la réservation. Arrivée 15 min
+            avant le départ.</p>
+          </div>
+          <div class="info-block">
+            <h4>Météo</h4>
+            <p>Canyoning praticable même sous un ciel voilé. En cas de risque d'orage ou de crue,
+            la sortie est reportée ou remboursée.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Faut-il savoir nager ?</summary>
+          <p>Savoir se déplacer dans l'eau suffit. Les combinaisons néoprène assurent une excellente
+          flottabilité et le guide est toujours à proximité.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Les sauts sont-ils obligatoires ?</summary>
+          <p>Jamais. Tous les sauts disposent d'un passage alternatif. C'est vous qui fixez le curseur
+          de vos sensations.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Que se passe-t-il en cas d'annulation ?</summary>
+          <p>Annulation gratuite jusqu'à 48h avant. En cas de conditions météo défavorables, nous
+          reprogrammons ou remboursons intégralement.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Je porte des lunettes, est-ce un problème ?</summary>
+          <p>Aucun souci : nous fournissons un cordon de maintien. Pour les lentilles, prévoir
+          un étui de rechange.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Peut-on prendre des photos pendant la descente ?</summary>
+          <p>Oui, notre guide capture votre aventure avec une caméra étanche. Photos et vidéos
+          vous sont envoyées gratuitement sous 48h.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Quel est le niveau de forme requis ?</summary>
+          <p>Une condition physique normale suffit pour les parcours Découverte et Sportif. Les
+          parcours Extrêmes demandent une bonne endurance.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PREUVE SOCIALE / AVIS ====== -->
+  <section class="section" id="avis">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow dark">Ils ont osé — ils ont adoré</span>
+        <h2>4,9/5 sur <span class="accent">Google & TripAdvisor</span>.</h2>
+        <p class="section-lede">Plus de 2 300 aventuriers nous font confiance chaque année.</p>
+      </div>
+
+      <div class="grid-reviews">
+
+        <article class="review-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« Expérience <strong>INOUBLIABLE</strong>. Thomas, notre guide, a été bienveillant avec
+          les enfants et super drôle. Le canyon est une pure merveille. On revient l'année prochaine ! »</p>
+          <footer>
+            <div class="avatar" aria-hidden="true">MC</div>
+            <div>
+              <strong>Marie C.</strong>
+              <small>Famille · Google · Juillet 2025</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« On a organisé l'EVG du meilleur pote ici, et franchement rien à redire. <strong>Pro
+          du début à la fin</strong>, ambiance au top, sensations garanties. Les vidéos envoyées après
+          sont la cerise sur le gâteau. »</p>
+          <footer>
+            <div class="avatar" aria-hidden="true">JK</div>
+            <div>
+              <strong>Julien K.</strong>
+              <small>EVG · TripAdvisor · Août 2025</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« Séminaire d'entreprise réussi à 100%. L'équipe de Karma est d'un professionnalisme
+          rare, la <strong>sécurité est impeccable</strong>, et l'aventure a vraiment soudé nos équipes.
+          Je recommande sans hésiter. »</p>
+          <footer>
+            <div class="avatar" aria-hidden="true">SL</div>
+            <div>
+              <strong>Sophie L.</strong>
+              <small>RH · Google · Juin 2025</small>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA FINAL ====== -->
+  <section class="section cta-band">
+    <div class="container cta-inner">
+      <h2>Prêt à vivre votre <span class="accent">plus belle descente</span> ?</h2>
+      <p>Les meilleures dates partent vite. Réservez en 2 minutes, ou contactez-nous pour du sur-mesure.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-cta">Réserver en ligne →</a>
+        <a href="tel:+33600000000" class="btn btn-ghost-light">📞 06 00 00 00 00</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="contact">
+    <div class="container grid-footer">
+
+      <div class="footer-col">
+        <a href="#hero" class="brand brand-footer">
+          <span class="brand-mark">KA</span>
+          <span class="brand-text">Karma<span>Aventure</span></span>
+        </a>
+        <p class="footer-tag">Guides diplômés d'État · Canyoning depuis 2011.<br/>Aventure, sécurité, émotion.</p>
+
+        <div class="socials" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-list">
+          <li>📞 <a href="tel:+33600000000">06 00 00 00 00</a></li>
+          <li>✉️ <a href="mailto:contact@karmaaventure.com">contact@karmaaventure.com</a></li>
+          <li>💬 <a href="#">WhatsApp direct</a></li>
+          <li>📍 Base Karma — Hautes-Alpes</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explorer</h4>
+        <ul class="footer-list">
+          <li><a href="#parcours">Tous les parcours</a></li>
+          <li><a href="#pour-qui">Groupes & séminaires</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#">Blog & aventures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Certifications</h4>
+        <div class="certs">
+          <span class="cert-badge">🛡️ BE/DE Canyon</span>
+          <span class="cert-badge">⭐ Qualité Tourisme</span>
+          <span class="cert-badge">🏔️ FFME partenaire</span>
+          <span class="cert-badge">✅ Assurance RC Pro</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Karma Aventure — Tous droits réservés.</p>
+        <ul class="legal">
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">CGV</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== BOUTON FLOTTANT WHATSAPP ====== -->
+  <a href="#" class="whatsapp-float" aria-label="Nous contacter sur WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.88 11.88 0 0 0 12.04 0C5.5 0 .18 5.3.18 11.83c0 2.08.54 4.11 1.57 5.9L0 24l6.44-1.69a11.83 11.83 0 0 0 5.6 1.42h.01c6.54 0 11.86-5.3 11.86-11.83 0-3.16-1.23-6.13-3.39-8.42zM12.05 21.6h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.82 1 1.02-3.72-.23-.38a9.76 9.76 0 0 1-1.51-5.22c0-5.43 4.43-9.84 9.87-9.84 2.63 0 5.11 1.02 6.97 2.88a9.77 9.77 0 0 1 2.89 6.97c0 5.43-4.43 9.89-9.8 9.89zm5.4-7.38c-.3-.15-1.76-.87-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.09 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
